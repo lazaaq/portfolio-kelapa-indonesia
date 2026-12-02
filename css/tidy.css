@@ -1,0 +1,53 @@
+/*
+ * tidy.css — perapihan kecil untuk index.html.
+ * Dimuat paling akhir; css/index.css asli tidak diubah.
+ * Hapus file ini + baris <link> di index.html untuk kembali ke tampilan awal.
+ */
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+html, body { overflow-x: hidden; }
+
+/* ---------- Carousel "Who are we?": panah sebelumnya putih di atas kotak putih ---------- */
+.who .carousel-control-prev,
+.who .carousel-control-next {
+  width: 8%;
+  color: #2d2d2d;
+  opacity: .55;
+}
+.who .carousel-control-prev:hover,
+.who .carousel-control-next:hover { color: #3aa534; opacity: 1; }
+.who .carousel-control-prev i,
+.who .carousel-control-next i { font-size: 1.9rem; line-height: 1; }
+.who .carousel-inner { padding: .5rem 0; }
+
+/* ---------- Product ---------- */
+.product .btn { padding: 1rem; border-radius: 1rem; transition: transform .2s, box-shadow .2s; }
+.product .btn:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0, 0, 0, .12); }
+.product .gambar img { max-width: 100%; object-fit: contain; }
+
+/* ---------- Certified: logo konsisten ---------- */
+.certified .gambar img { max-width: 220px; width: 70%; height: auto; }
+
+/* ---------- Contact ---------- */
+.contact .box { background: #fff; }
+.contact .form-control:focus { border-color: #77D970; box-shadow: 0 0 0 .2rem rgba(119, 217, 112, .25); }
+.contact .box .body .value { word-break: break-word; }
+
+/* ---------- Tablet & mobile ---------- */
+@media (max-width: 991px) {
+  .who .carousel-inner { padding: .5rem 3rem; }
+}
+@media (max-width: 575px) {
+  .who { margin-top: 5rem; }
+  .who .box { padding: 1.25rem .5rem; }
+  .who .carousel-inner { padding: .5rem 2.25rem; }
+  .who .deskripsi { font-size: .9rem; }
+  .who .carousel-control-prev,
+  .who .carousel-control-next { width: 12%; }
+  .who .carousel-control-prev i,
+  .who .carousel-control-next i { font-size: 1.5rem; }
+
+  .product .text { font-size: 1.25rem; }
+  .certified .text { font-size: .85rem; }
+  .contact .box { padding: 1.75rem 1.25rem; }
+}
